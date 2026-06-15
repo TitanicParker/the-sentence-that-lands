@@ -1,281 +1,605 @@
-# Slide Outline: The Sentence That Lands
+# The Sentence That Lands: slide outline
 
-## 01. Why is understanding shareable?
+Controlling source: `coherence_engine_teleprompter.html`
+Design reference: `Keynote Hour.md`
 
-- Time: 1:30
-- Words: 184
-- Slide cue: A simple question on screen: Why can one mind bring another mind to understand?
-- Transition cue: If understanding can be shared, then there must be a route between minds.
+The sequence preserves the 40 teleprompter segments. Each slide has one primary landing; terminology appears only after recognition.
 
-## 02. People speak because minds differ.
+## Slide 01 — Why is understanding shareable?
 
-- Time: 1:30
-- Words: 181
-- Slide cue: Two separate silhouettes or circles of attention, with a bridge forming between them.
-- Transition cue: Once minds differ, a sentence becomes the instrument that changes one model into another.
+**On-slide text**
+- Why can one mind bring another mind to understand?
 
-## 03. A sentence changes a model.
+**Visual cue**  
+Two separate fields with a quiet route forming between them.
 
-- Time: 1:30
-- Words: 186
-- Slide cue: Before and after mental model: a loose field becoming more organized after a sentence.
-- Transition cue: To see that change clearly, we need to look at the before and after of a sentence.
+**Speaker alignment note**  
+Hold the opening question. Do not define the system. Let shareability feel ordinary and mysterious.
 
-## 04. Before / After.
+**Transition cue**  
+If understanding can be shared, there must be a route between minds.
 
-- Time: 1:30
-- Words: 182
-- Slide cue: A split screen: Before, many live possibilities; After, one stabilized landing.
-- Transition cue: Once we see before and after, we can name the movement from one to the other.
+## Slide 02 — People speak because minds differ.
 
-## 05. X → Y.
+**On-slide text**
+- Speech begins in difference.
+- A sentence asks one mind to change.
 
-- Time: 1:30
-- Words: 178
-- Slide cue: Large X → Y, with X labelled taken up and Y labelled settled as.
-- Transition cue: Now we can test this movement in ordinary sentences, beginning with time.
+**Visual cue**  
+Two circles of attention; one bridge appears.
 
-## 06. “The meeting starts at nine.”
+**Speaker alignment note**  
+Align with the script’s movement from difference to shared action. Keep the slide human, not technical.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: A calendar or clock with multiple possible times fading until 9:00 remains.
-- Transition cue: The next sentence changes space rather than time, but the same before and after appears.
+**Transition cue**  
+Once minds differ, the sentence becomes the instrument of change.
 
-## 07. “The road splits into two paths.”
+## Slide 03 — A sentence changes a model.
 
-- Time: 1:30
-- Words: 188
-- Slide cue: A single road becoming a fork, with two possible paths visible.
-- Transition cue: Now we shift from a road to an object, and watch a sentence settle a state.
+**On-slide text**
+- Before the sentence: several possibilities.
+- After the sentence: a changed field.
 
-## 08. “The door is closed.”
+**Visual cue**  
+Loose field becoming organized after a sentence passes through it.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: A door with possible states around it; open, ajar, unknown fade; closed remains.
-- Transition cue: A closely related sentence will now show that similar content can land differently.
+**Speaker alignment note**  
+Use “model” as working shape, not theory. The audience should feel the before/after shift.
 
-## 09. “The door closed.”
+**Transition cue**  
+To see the change clearly, look at before and after.
 
-- Time: 1:30
-- Words: 182
-- Slide cue: A door moving from open to shut, shown as a before-to-after event.
-- Transition cue: A third door sentence will show that a relation can maintain a state.
+## Slide 04 — Before / After.
 
-## 10. “The latch keeps the door closed.”
+**On-slide text**
+- Before: the field is open.
+- After: something stands.
 
-- Time: 1:30
-- Words: 187
-- Slide cue: Door, latch, and closed state, with the latch shown as the maintaining mechanism.
-- Transition cue: Now we can compare the three door sentences together.
+**Visual cue**  
+Split field: many live possibilities on left, one settled landing on right.
 
-## 11. Same door, three landings.
+**Speaker alignment note**  
+This is the first clean landing. Let the line “Understanding is the after-state made stable” carry the slide.
 
-- Time: 1:30
-- Words: 189
-- Slide cue: Three rows: state, event, maintained relation, all using the same door image.
-- Transition cue: Because meaning alone is not enough, we need a deeper account of sentence action.
+**Transition cue**  
+Once before and after are visible, the movement can be named.
 
-## 12. Meaning is not enough.
+## Slide 05 — X → Y.
 
-- Time: 1:30
-- Words: 186
-- Slide cue: The word Meaning on screen, with beneath it: state, event, relation, mechanism.
-- Transition cue: If meaning is not enough, we need to look at sentences as operations.
+**On-slide text**
+- X: taken up
+- Y: settled as
 
-## 13. Sentences perform operations.
+**Visual cue**  
+Large X to Y passage with a narrowing path.
 
-- Time: 1:30
-- Words: 185
-- Slide cue: Several simple sentence examples, each shown as doing something: cut, spread, link, adjust, gather, stop.
-- Transition cue: As we watch many sentence operations, they begin to cluster.
+**Speaker alignment note**  
+Introduce notation as a memory of an experience already walked, not as algebra.
 
-## 14. The operations begin to cluster.
+**Transition cue**  
+Now test the movement in ordinary sentences.
 
-- Time: 1:30
-- Words: 187
-- Slide cue: Many small arrows and sentence examples gathering into six loose clusters.
-- Transition cue: The first cluster we name is distinction: the operation of making a cut.
+## Slide 06 — “The meeting starts at nine.”
 
-## 15. Distinction.
+**On-slide text**
+- An open scheduling field narrows to one usable time.
+- 9:00 stands.
 
-- Time: 1:30
-- Words: 183
-- Slide cue: A field being divided by a line; one side selected or marked.
-- Transition cue: The next operation does not cut the field down; it opens the field outward.
+**Visual cue**  
+Possible times fade until 9:00 remains.
 
-## 16. Expansion.
+**Speaker alignment note**  
+Keep this practical: the landing changes behaviour.
 
-- Time: 1:30
-- Words: 185
-- Slide cue: A point or source spreading into wider space; multiple paths appearing.
-- Transition cue: After expansion, we need the family that binds things together: relation.
+**Transition cue**  
+The next sentence changes space rather than time.
 
-## 17. Relation.
+## Slide 07 — “The road splits into two paths.”
 
-- Time: 1:30
-- Words: 187
-- Slide cue: Two elements connected by a line, then shown adjusting together.
-- Transition cue: Sometimes relation is not enough, because a prior model has to be changed; that is correction.
+**On-slide text**
+- A single way forward becomes a structured choice.
 
-## 18. Correction.
+**Visual cue**  
+One road forking into two paths.
 
-- Time: 1:30
-- Words: 186
-- Slide cue: A path bending or pivoting after meeting a corrective marker.
-- Transition cue: When correction gathers many pieces into one working form, we approach integration.
+**Speaker alignment note**  
+The landing is not one answer; it is determinate branching.
 
-## 19. Integration.
+**Transition cue**  
+Now move from space to state.
 
-- Time: 1:30
-- Words: 185
-- Slide cue: Several pieces moving into a single working whole.
-- Transition cue: The final family is the one in which further demand simply ends: closure.
+## Slide 08 — “The door is closed.”
 
-## 20. Closure.
+**On-slide text**
+- The door settles as closed.
 
-- Time: 1:30
-- Words: 186
-- Slide cue: A moving line arriving at a full stop; a door, journey, or process ending.
-- Transition cue: Now we can place all six families beside one another.
+**Visual cue**  
+Open, ajar, unknown fade; closed remains.
 
-## 21. Six ways sentences change things.
+**Speaker alignment note**  
+Let plainness do the work. One thing becomes stable enough to build on.
 
-- Time: 1:30
-- Words: 188
-- Slide cue: Six clean icons labelled Distinction, Expansion, Relation, Correction, Integration, Closure.
-- Transition cue: But a sentence does not only perform an operation. It also sends attention in a direction.
+**Transition cue**  
+A small wording change produces a different landing.
 
-## 22. Operations also have direction.
+## Slide 09 — “The door closed.”
 
-- Time: 1:30
-- Words: 183
-- Slide cue: One operation shown aiming inward, laterally, and outward.
-- Transition cue: The first direction is toward: attention narrowing into a focal landing.
+**On-slide text**
+- Not a state only.
+- A completed movement.
 
-## 23. Toward.
+**Visual cue**  
+Door moving from open to shut.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: An arrow narrowing into one bright point.
-- Transition cue: Across will show a different posture: not narrowing into one point, but holding a span.
+**Speaker alignment note**  
+Contrast with the previous slide. Same door, different landing.
 
-## 24. Across.
+**Transition cue**  
+A third door sentence adds a maintaining relation.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: Two or more points connected across a horizontal span.
-- Transition cue: Away will show the third posture: release, refusal, or withdrawal from continuation.
+## Slide 10 — “The latch keeps the door closed.”
 
-## 25. Away.
+**On-slide text**
+- Closedness is sustained by a mechanism.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: An arrow moving away from a prior field, with alternatives fading.
-- Transition cue: Now that we have operations and direction, we need the final question: how does the sentence finish?
+**Visual cue**  
+Door, latch, and closed state held together.
 
-## 26. Sentences finish differently.
+**Speaker alignment note**  
+Make the relation visible without overexplaining it.
 
-- Time: 1:30
-- Words: 186
-- Slide cue: Three endings appearing: state, relation, action or effect.
-- Transition cue: The first kind of finish is Is: the sentence settles what is the case.
+**Transition cue**  
+Now compare all three door sentences.
 
-## 27. Is.
+## Slide 11 — Same door, three landings.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: A single statement standing firm: This is the issue. The door is closed.
-- Transition cue: With will show the sentence resting not in identity alone, but in relation.
+**On-slide text**
+- State.
+- Event.
+- Maintained relation.
 
-## 28. With.
+**Visual cue**  
+Three rows using the same door image with three landing labels.
 
-- Time: 1:30
-- Words: 186
-- Slide cue: Two elements held together by a stable bond.
-- Transition cue: Does will show the third finish: action, function, production, or effect.
+**Speaker alignment note**  
+This is the decisive recognition: content similarity does not determine landing.
 
-## 29. Does.
+**Transition cue**  
+Because content alone is not enough, ask how the sentence completes.
 
-- Time: 1:30
-- Words: 187
-- Slide cue: A process or action completing: movement, production, effect.
-- Transition cue: Now combine the three directions with the three finishes.
+## Slide 12 — Meaning is not enough.
 
-## 30. 3 × 3 endings.
+**On-slide text**
+- Meaning is the visible surface.
+- Completion is the hidden act.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: A 3 by 3 grid: Toward, Across, Away crossed with Is, With, Does.
-- Transition cue: This gives nine ways a sentence can come to rest before we even choose the operation.
+**Visual cue**  
+Surface word “Meaning” above deeper landing layers.
 
-## 31. Nine ways to come to rest.
+**Speaker alignment note**  
+Do not sound anti-meaning. The point is precision: how meaning arrives.
 
-- Time: 1:30
-- Words: 186
-- Slide cue: The nine cells highlighted one at a time, with short plain examples.
-- Transition cue: Now multiply these nine endings by the six operations we already found.
+**Transition cue**  
+If meaning is not enough, read sentences as operations.
 
-## 32. Six operators × nine endings.
+## Slide 13 — Sentences perform operations.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: Six operator rows, nine ending columns, forming a full matrix.
-- Transition cue: That full multiplication gives fifty-four possible landings.
+**On-slide text**
+- They cut.
+- They open.
+- They bind.
+- They pivot.
+- They gather.
+- They stop.
 
-## 33. Fifty-four possible landings.
+**Visual cue**  
+Six verbs as quiet action marks.
 
-- Time: 1:30
-- Words: 187
-- Slide cue: Large 54, then a calm full grid appearing behind it.
-- Transition cue: But the number only matters if it follows from necessity rather than design preference.
+**Speaker alignment note**  
+Keep these as ordinary recognitions, before formal families.
 
-## 34. Why fifty-four is not arbitrary.
+**Transition cue**  
+As these operations recur, they begin to cluster.
 
-- Time: 1:30
-- Words: 188
-- Slide cue: The equation 6 × 3 × 3 = 54, with each factor labelled by necessity.
-- Transition cue: The next question is how such a system becomes trustworthy in practice.
+## Slide 14 — The operations begin to cluster.
 
-## 35. Saturation.
+**On-slide text**
+- Not endless new actions.
+- Recurring shapes of landing.
 
-- Time: 1:30
-- Words: 184
-- Slide cue: Many sentence examples flowing into the grid, filling cells repeatedly.
-- Transition cue: As sentences recur in the same cells, the names of the landings begin to behave like attractors.
+**Visual cue**  
+Many sentence arrows gathering into six loose clusters.
 
-## 36. Names become attractors.
+**Speaker alignment note**  
+Stress recurrence from below, not system from above.
 
-- Time: 1:30
-- Words: 187
-- Slide cue: Named basins: Chain Step, Reciprocal Shift, Boundary Reset, Stable Convergence, Rest State.
-- Transition cue: The same discipline applies not only to sentences, but to proof.
+**Transition cue**  
+The first cluster is distinction: the making of a cut.
 
-## 37. Proof works the same way.
+## Slide 15 — Distinction.
 
-- Time: 1:30
-- Words: 188
-- Slide cue: Return to the twig proof staircase: each proof sentence as a landing.
-- Transition cue: Geometry then gives this process a visible body.
+**On-slide text**
+- A sentence can land by making a cut.
 
-## 38. Geometry gives it a body.
+**Visual cue**  
+One field divided; one side selected.
 
-- Time: 1:30
-- Words: 188
-- Slide cue: A compass drawing a circle: fixed center, held opening, moving hand, emerging boundary.
-- Transition cue: Now the thesis can be stated plainly.
+**Speaker alignment note**  
+Use examples from the script: not speed but accuracy; she chose the red option.
 
-## 39. The thesis.
+**Transition cue**  
+The next operation opens rather than cuts down.
 
-- Time: 1:30
-- Words: 187
-- Slide cue: One clean statement: Understanding requires stable completion.
-- Transition cue: End by returning to the simplest sentence of the whole presentation.
+## Slide 16 — Expansion.
 
-## 40. Final sentence.
+**On-slide text**
+- A sentence can land by opening the field.
 
-- Time: 1:30
-- Words: 180
-- Slide cue: Single sentence on screen: Understanding lands.
-- Transition cue: Let the final sentence rest. No further slide.
+**Visual cue**  
+A point spreading outward into multiple paths.
+
+**Speaker alignment note**  
+Let the paradox stand: sometimes openness itself is the landing.
+
+**Transition cue**  
+After opening, we need the family that binds.
+
+## Slide 17 — Relation.
+
+**On-slide text**
+- A sentence can land by binding things together.
+
+**Visual cue**  
+Two elements held in mutual relation.
+
+**Speaker alignment note**  
+The listener must hold X with Y. The landing is the binding.
+
+**Transition cue**  
+Sometimes a prior model must be changed; that is correction.
+
+## Slide 18 — Correction.
+
+**On-slide text**
+- A sentence can land by pivoting a prior course.
+
+**Visual cue**  
+A path bends after meeting a corrective marker.
+
+**Speaker alignment note**  
+Correction is structured adjustment, not mere negation.
+
+**Transition cue**  
+When pieces gather into one working form, we approach integration.
+
+## Slide 19 — Integration.
+
+**On-slide text**
+- A sentence can land by gathering parts into a whole.
+
+**Visual cue**  
+Separate pieces moving into one working unit.
+
+**Speaker alignment note**  
+Differentiate relation from integration: binding is not yet unity.
+
+**Transition cue**  
+The final family is the one where demand ends.
+
+## Slide 20 — Closure.
+
+**On-slide text**
+- A sentence can land by ending further demand.
+
+**Visual cue**  
+A moving line arriving at a full stop.
+
+**Speaker alignment note**  
+Name closure carefully. It is lawful ending, not merely final tone.
+
+**Transition cue**  
+Now place all six families beside one another.
+
+## Slide 21 — Six ways sentences change things.
+
+**On-slide text**
+- Distinction cuts.
+- Expansion opens.
+- Relation binds.
+- Correction pivots.
+- Integration gathers.
+- Closure stops.
+
+**Visual cue**  
+Six clean operator names, no symbols.
+
+**Speaker alignment note**  
+This is the first formal naming. Emphasize operators as landing-actions, not topics.
+
+**Transition cue**  
+A sentence also sends attention in a direction.
+
+## Slide 22 — Operations also have direction.
+
+**On-slide text**
+- The operation lands somewhere.
+
+**Visual cue**  
+One operation aimed inward, across, and away.
+
+**Speaker alignment note**  
+Introduce orientation as attention at completion, not physical direction.
+
+**Transition cue**  
+First direction: toward.
+
+## Slide 23 — Toward.
+
+**On-slide text**
+- Attention converges into a focus.
+
+**Visual cue**  
+An arrow narrowing into one bright point.
+
+**Speaker alignment note**  
+Give examples: this is the issue; the answer is twelve.
+
+**Transition cue**  
+Across holds a span instead of narrowing to one point.
+
+## Slide 24 — Across.
+
+**On-slide text**
+- Attention spans a relation.
+
+**Visual cue**  
+Two points held across a stable line.
+
+**Speaker alignment note**  
+Let pressure with temperature carry the idea of held comparison.
+
+**Transition cue**  
+Away completes through release or withdrawal.
+
+## Slide 25 — Away.
+
+**On-slide text**
+- Attention releases from what no longer continues.
+
+**Visual cue**  
+Alternatives fading as one outcome remains.
+
+**Speaker alignment note**  
+Use silence and argument-ended examples. Away is exact, not vague.
+
+**Transition cue**  
+Now ask how the sentence finishes.
+
+## Slide 26 — Sentences finish differently.
+
+**On-slide text**
+- What stands?
+- What holds with something else?
+- What happens or follows?
+
+**Visual cue**  
+Three landing modes appearing: state, relation, effect.
+
+**Speaker alignment note**  
+Prepare Is / With / Does without overtechnical phrasing.
+
+**Transition cue**  
+The first finish is Is.
+
+## Slide 27 — Is.
+
+**On-slide text**
+- The sentence settles what is the case.
+
+**Visual cue**  
+A statement standing firm.
+
+**Speaker alignment note**  
+Make clear this is not simply the word “is”; it is the mode of rest.
+
+**Transition cue**  
+With rests in relation.
+
+## Slide 28 — With.
+
+**On-slide text**
+- The sentence settles how things hold together.
+
+**Visual cue**  
+Two elements held by a stable bond.
+
+**Speaker alignment note**  
+Bring back latch, prices, lock/key. The landing is linkage.
+
+**Transition cue**  
+Does rests in action, function, production, or effect.
+
+## Slide 29 — Does.
+
+**On-slide text**
+- The sentence settles what happens, functions, produces, or follows.
+
+**Visual cue**  
+A movement completing into an effect.
+
+**Speaker alignment note**  
+Do not equate Does with verbs. It is the terminal mode of occurrence or function.
+
+**Transition cue**  
+Now combine directions with finishes.
+
+## Slide 30 — 3 × 3 endings.
+
+**On-slide text**
+- Toward / Across / Away
+- Is / With / Does
+
+**Visual cue**  
+A quiet 3 by 3 grid.
+
+**Speaker alignment note**  
+The grid should feel like a memory of distinctions already experienced.
+
+**Transition cue**  
+This gives nine ways a sentence can come to rest.
+
+## Slide 31 — Nine ways to come to rest.
+
+**On-slide text**
+- Each operation can land through nine endings.
+
+**Visual cue**  
+Nine cells highlighted one at a time.
+
+**Speaker alignment note**  
+Say that the machinery is beginning to appear, but it has been earned.
+
+**Transition cue**  
+Now multiply the nine endings by the six operations.
+
+## Slide 32 — Six operators × nine endings.
+
+**On-slide text**
+- 6 × 9
+
+**Visual cue**  
+Six rows crossing nine ending columns.
+
+**Speaker alignment note**  
+Do not overfill the slide. The multiplication is the landing.
+
+**Transition cue**  
+That multiplication gives fifty-four possible landings.
+
+## Slide 33 — Fifty-four possible landings.
+
+**On-slide text**
+- 54
+
+**Visual cue**  
+Large 54 over a calm, subdued grid.
+
+**Speaker alignment note**  
+This is the first full claim. Keep the tone modest: proposed landing space.
+
+**Transition cue**  
+The number matters only if it follows from necessity.
+
+## Slide 34 — Why fifty-four is not arbitrary.
+
+**On-slide text**
+- Operation.
+- Direction.
+- Finish.
+- 6 × 3 × 3 = 54
+
+**Visual cue**  
+Three necessary questions producing the equation.
+
+**Speaker alignment note**  
+Emphasize necessity rather than elegance.
+
+**Transition cue**  
+The system becomes trustworthy only by meeting sentences repeatedly.
+
+## Slide 35 — Saturation.
+
+**On-slide text**
+- Many sentences.
+- Repeated landings.
+- Recognition stabilizes.
+
+**Visual cue**  
+Sentence dots flowing into repeated cells.
+
+**Speaker alignment note**  
+This is the empirical face: do not trust the neat grid; walk sentences.
+
+**Transition cue**  
+As recurrence builds, names behave like attractors.
+
+## Slide 36 — Names become attractors.
+
+**On-slide text**
+- Chain Step
+- Reciprocal Shift
+- Boundary Reset
+- Stable Convergence
+- Rest State
+
+**Visual cue**  
+Named basins receiving sentence dots.
+
+**Speaker alignment note**  
+Names are handles for recurrence, not decoration.
+
+**Transition cue**  
+The same discipline applies to proof.
+
+## Slide 37 — Proof works the same way.
+
+**On-slide text**
+- A proof is a route made of small landings.
+
+**Visual cue**  
+Twig proof staircase: whole, whole, shared part, remainder.
+
+**Speaker alignment note**  
+Return to the twigs. Each sentence in a proof must land enough for the next to stand.
+
+**Transition cue**  
+Geometry gives this process a visible body.
+
+## Slide 38 — Geometry gives it a body.
+
+**On-slide text**
+- Movement under constraint until form appears.
+
+**Visual cue**  
+Compass point, fixed opening, sweep, boundary.
+
+**Speaker alignment note**  
+Make geometry more than metaphor. The compass shows constrained completion.
+
+**Transition cue**  
+Now the thesis can be stated plainly.
+
+## Slide 39 — The thesis.
+
+**On-slide text**
+- Understanding requires stable completion.
+
+**Visual cue**  
+One clean statement with quiet supporting trace of route, sentence, proof, geometry.
+
+**Speaker alignment note**  
+State the thesis without triumph. Use may / appears / can be mapped.
+
+**Transition cue**  
+End by returning to the simplest sentence.
+
+## Slide 40 — Final sentence.
+
+**On-slide text**
+- Understanding lands.
+
+**Visual cue**  
+Single sentence resting alone.
+
+**Speaker alignment note**  
+No machinery. Let the final sentence rest.
+
+**Transition cue**  
+No further slide.
+
+# Slides that still feel visually weak
+
+- Slide 14, `The operations begin to cluster`: needs careful visual restraint so the six clusters do not feel like premature machinery.
+- Slide 31, `Nine ways to come to rest`: should be animated or revealed incrementally in the web deck; a static grid may feel too abstract.
+- Slide 36, `Names become attractors`: basin imagery may need refinement after rehearsal so the names feel earned, not decorative.
+- Slide 38, `Geometry gives it a body`: strongest if supported later by a real compass/geometry image or short animation.
