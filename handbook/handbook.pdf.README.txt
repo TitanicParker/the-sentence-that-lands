@@ -1,0 +1,1 @@
+PDF should be exported from handbook/index.html or source/handbook.md when the handbook text is stable. Do not use PDF as the master file.
