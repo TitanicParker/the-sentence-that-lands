@@ -1,0 +1,1 @@
+PowerPoint should be exported from source/slides.md or slides/deck.html. Do not use PPTX as the master file.
