@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Sentence That Lands — One-Hour Runtime</title>
+<style>
+:root{--bg:#05080d;--paper:rgba(255,250,241,.94);--ink:#15120f;--muted:#6f665c;--line:rgba(216,199,181,.78);--accent:#8a5420;--accent2:#294d4a;--glow:rgba(100,255,210,.14)}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);font-family:Georgia,'Times New Roman',serif}body{cursor:none;color:var(--ink)}.stage{position:fixed;inset:0;background:#05080d;overflow:hidden}.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#05080d;opacity:0;transition:opacity 4200ms ease-in-out;pointer-events:none}.bgframe.active{opacity:1}.veil{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 48%,rgba(5,8,13,0) 36%,rgba(5,8,13,.18) 62%,rgba(5,8,13,.72) 100%),linear-gradient(180deg,rgba(5,8,13,.04),rgba(5,8,13,0) 58%,rgba(5,8,13,.82));z-index:2}.card{position:absolute;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);width:min(1180px,86vw);min-height:min(560px,70vh);display:grid;grid-template-columns:1.05fr .95fr;gap:min(5vw,60px);align-items:center;padding:clamp(28px,5vw,70px);border:1px solid var(--line);border-radius:34px;background:linear-gradient(180deg,rgba(255,253,248,.94),rgba(245,239,230,.90));box-shadow:0 40px 150px rgba(0,0,0,.45),0 0 90px var(--glow);opacity:0;transition:opacity 1800ms ease,transform 1800ms ease,filter 1800ms ease;filter:blur(8px)}.card.show{opacity:1;transform:translate(-50%,-50%) scale(1);filter:blur(0)}.card.hide{opacity:0;transform:translate(-50%,-50%) scale(.985);filter:blur(10px)}.kicker{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);font-weight:850;font-size:clamp(11px,1.2vw,14px);margin-bottom:1.2rem}h1{font-size:clamp(42px,6vw,84px);line-height:.93;letter-spacing:-.055em;margin:0 0 2.2rem;font-weight:600}.lines{display:flex;flex-direction:column;gap:.85rem}.line{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:clamp(20px,2.6vw,34px);line-height:1.12;font-weight:760;color:var(--accent2)}.visual{height:100%;min-height:260px;display:grid;place-items:center;position:relative}.vbox{width:100%;height:62%;min-height:260px;position:relative;border-radius:30px;background:rgba(255,253,248,.52);border:1px solid rgba(215,199,180,.9);overflow:hidden}.dot{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--accent2)}.big{font-size:clamp(90px,18vw,260px);font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:900;letter-spacing:-.08em;color:var(--accent)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:8px;width:84%;height:72%}.cell{border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--muted);font-weight:700;background:rgba(255,250,241,.6);text-align:center;padding:5px}.cell.hot{background:rgba(138,84,32,.14);color:var(--accent)}.ops{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;width:92%}.op{border:1px solid var(--line);border-radius:18px;padding:16px;text-align:center;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:800;color:var(--accent2);background:rgba(255,250,241,.62)}.status{position:absolute;z-index:7;left:18px;right:18px;bottom:16px;display:flex;align-items:center;gap:12px;color:rgba(235,250,246,.78);font:700 13px/1.2 ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.02em;opacity:.72;transition:opacity .3s ease}.status:hover{opacity:1;cursor:auto}.progress{height:5px;flex:1;background:rgba(255,255,255,.12);border-radius:999px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#ffd36e,#64ffd2);border-radius:999px}button{cursor:auto;border:1px solid rgba(255,255,255,.2);background:rgba(5,8,13,.58);color:rgba(235,250,246,.9);border-radius:999px;padding:7px 10px;font:800 12px ui-sans-serif,system-ui}@media(max-width:760px){.card{grid-template-columns:1fr;width:90vw;min-height:72vh;padding:28px 22px}.visual{min-height:180px}.status{font-size:11px;gap:7px}button{padding:6px 8px}}
+</style>
+</head>
+<body>
+<div class="stage" aria-hidden="true"><iframe id="bgA" class="bgframe active" src="../theorem_zero_canonical_substrate_v1_0_native_visual_runtime.html"></iframe><iframe id="bgB" class="bgframe" src="../galway-cycle.html"></iframe><div class="veil"></div></div>
+<section id="card" class="card" aria-live="polite"></section>
+<div class="status"><button id="play">Play</button><button id="pause">Pause</button><button id="reset">Reset</button><button id="full">Fullscreen</button><span id="clock">00:00 / 60:00</span><span id="seg">Segment 01 / 40</span><div class="progress"><div id="bar" class="bar"></div></div></div>
+<script>
+const slides=[
+{t:'Why is understanding shareable?',x:['Why can one mind bring another mind to understand?'],k:'bridge'},
+{t:'People speak because minds differ.',x:['Speech begins in difference.','A sentence asks one mind to change.'],k:'bridge'},
+{t:'A sentence changes a model.',x:['Before the sentence: several possibilities.','After the sentence: a changed field.'],k:'beforeafter'},
+{t:'Before / After.',x:['Before: the field is open.','After: something stands.'],k:'beforeafter'},
+{t:'X → Y.',x:['X: taken up','Y: settled as'],k:'xy'},
+{t:'“The meeting starts at nine.”',x:['An open scheduling field narrows to one usable time.','9:00 stands.'],k:'time'},
+{t:'“The road splits into two paths.”',x:['A single way forward becomes a structured choice.'],k:'fork'},
+{t:'“The door is closed.”',x:['The door settles as closed.'],k:'doorstate'},
+{t:'“The door closed.”',x:['Not a state only.','A completed movement.'],k:'doorevent'},
+{t:'“The latch keeps the door closed.”',x:['Closedness is sustained by a mechanism.'],k:'mechanism'},
+{t:'Same door, three landings.',x:['State.','Event.','Maintained relation.'],k:'three'},
+{t:'Meaning is not enough.',x:['Meaning is the visible surface.','Completion is the hidden act.'],k:'layers'},
+{t:'Sentences perform operations.',x:['They cut.','They open.','They bind.','They pivot.','They gather.','They stop.'],k:'sixverbs'},
+{t:'The operations begin to cluster.',x:['Not endless new actions.','Recurring shapes of landing.'],k:'clusters'},
+{t:'Distinction.',x:['A sentence can land by making a cut.'],k:'cut'},
+{t:'Expansion.',x:['A sentence can land by opening the field.'],k:'spread'},
+{t:'Relation.',x:['A sentence can land by binding things together.'],k:'relation'},
+{t:'Correction.',x:['A sentence can land by pivoting a prior course.'],k:'pivot'},
+{t:'Integration.',x:['A sentence can land by gathering parts into a whole.'],k:'merge'},
+{t:'Closure.',x:['A sentence can land by ending further demand.'],k:'stop'},
+{t:'Six ways sentences change things.',x:['Distinction cuts.','Expansion opens.','Relation binds.','Correction pivots.','Integration gathers.','Closure stops.'],k:'operators'},
+{t:'Operations also have direction.',x:['The operation lands somewhere.'],k:'direction'},
+{t:'Toward.',x:['Attention converges into a focus.'],k:'toward'},
+{t:'Across.',x:['Attention spans a relation.'],k:'across'},
+{t:'Away.',x:['Attention releases from what no longer continues.'],k:'away'},
+{t:'Sentences finish differently.',x:['What stands?','What holds with something else?','What happens or follows?'],k:'finish'},
+{t:'Is.',x:['The sentence settles what is the case.'],k:'is'},
+{t:'With.',x:['The sentence settles how things hold together.'],k:'with'},
+{t:'Does.',x:['The sentence settles what happens, functions, produces, or follows.'],k:'does'},
+{t:'3 × 3 endings.',x:['Toward / Across / Away','Is / With / Does'],k:'grid3'},
+{t:'Nine ways to come to rest.',x:['Each operation can land through nine endings.'],k:'nine'},
+{t:'Six operators × nine endings.',x:['6 × 9'],k:'matrix'},
+{t:'Fifty-four possible landings.',x:['54'],k:'fiftyfour'},
+{t:'Why fifty-four is not arbitrary.',x:['Operation.','Direction.','Finish.','6 × 3 × 3 = 54'],k:'equation'},
+{t:'Saturation.',x:['Many sentences.','Repeated landings.','Recognition stabilizes.'],k:'saturation'},
+{t:'Names become attractors.',x:['Chain Step','Reciprocal Shift','Boundary Reset','Stable Convergence','Rest State'],k:'names'},
+{t:'Proof works the same way.',x:['A proof is a route made of small landings.'],k:'proof'},
+{t:'Geometry gives it a body.',x:['Movement under constraint until form appears.'],k:'compass'},
+{t:'The thesis.',x:['Understanding requires stable completion.'],k:'thesis'},
+{t:'Final sentence.',x:['Understanding lands.'],k:'final'}];
+const SEGMENT_MS=90000,CARD_MS=38000,TOTAL_MS=SEGMENT_MS*slides.length;
+const visualSources=['../theorem_zero_canonical_substrate_v1_0_native_visual_runtime.html','../galway-cycle.html','../galway/galway-unit-field.html','../galway/galway-circle-source.html','../galway/galway-hex-chamber.html','../galway/galway-identity.html','../galway/galway-shell-breath.html','../galway/galway-edge-instrument.html','../galway/galway-soft-fill-field.html','../galway/galway-line-breath-field.html'];
+let running=false,startedAt=0,elapsedBeforePause=0,raf=null,lastSegment=-1,lastVisual=-1;const card=document.getElementById('card'),bar=document.getElementById('bar'),clock=document.getElementById('clock'),seg=document.getElementById('seg');let currentBg=document.getElementById('bgA'),nextBg=document.getElementById('bgB');
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function fmt(ms){ms=Math.max(0,Math.min(TOTAL_MS,ms));const t=Math.floor(ms/1000),m=String(Math.floor(t/60)).padStart(2,'0'),s=String(t%60).padStart(2,'0');return `${m}:${s}`;}
+function visual(type,n){if(type==='xy')return '<div class="big">X → Y</div>';if(type==='fiftyfour')return '<div class="big">54</div>';if(type==='operators')return `<div class="ops">${['Distinction','Expansion','Relation','Correction','Integration','Closure'].map(x=>`<div class="op">${x}</div>`).join('')}</div>`;if(type==='grid3'||type==='nine')return `<div class="grid3">${['Toward Is','Toward With','Toward Does','Across Is','Across With','Across Does','Away Is','Away With','Away Does'].map((x,i)=>`<div class="cell ${i===n%9?'hot':''}">${x}</div>`).join('')}</div>`;if(type==='matrix'||type==='equation')return '<div class="big" style="font-size:clamp(58px,10vw,150px)">6 × 3 × 3</div>';if(type==='final')return '<div class="big" style="font-size:clamp(48px,8vw,120px);letter-spacing:-.06em">lands</div>';return `<div class="vbox">${Array.from({length:9},(_,i)=>`<span class="dot" style="left:${12+(i*11)%75}%;top:${18+(i*23)%60}%;opacity:${.25+i*.07}"></span>`).join('')}<div style="position:absolute;left:12%;right:12%;top:50%;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));transform:rotate(${(n%6-2)*9}deg)"></div><div style="position:absolute;right:13%;top:43%;font-family:ui-sans-serif,system-ui;font-size:42px;color:var(--accent2)">→</div></div>`;}
+function renderCard(i){const s=slides[i];card.innerHTML=`<div class="copy"><div class="kicker">Slide ${String(i+1).padStart(2,'0')} / 40</div><h1>${esc(s.t)}</h1><div class="lines">${s.x.map(t=>`<div class="line">${esc(t)}</div>`).join('')}</div></div><div class="visual">${visual(s.k,i)}</div>`;}
+function setVisual(i){const vi=i%visualSources.length;if(vi===lastVisual)return;lastVisual=vi;nextBg.src=visualSources[vi];setTimeout(()=>{nextBg.classList.add('active');currentBg.classList.remove('active');const tmp=currentBg;currentBg=nextBg;nextBg=tmp;},250);}
+function apply(t){t=Math.max(0,Math.min(TOTAL_MS,t));const i=Math.min(slides.length-1,Math.floor(t/SEGMENT_MS));const within=t-i*SEGMENT_MS;if(i!==lastSegment){lastSegment=i;renderCard(i);setVisual(i);}card.classList.toggle('show',within<CARD_MS);card.classList.toggle('hide',within>=CARD_MS);bar.style.width=(t/TOTAL_MS*100).toFixed(3)+'%';clock.textContent=`${fmt(t)} / 60:00`;seg.textContent=`Segment ${String(i+1).padStart(2,'0')} / 40`;}
+function loop(){if(!running)return;const t=elapsedBeforePause+(performance.now()-startedAt);apply(t);if(t>=TOTAL_MS){running=false;return;}raf=requestAnimationFrame(loop);}function play(){if(running)return;running=true;startedAt=performance.now();raf=requestAnimationFrame(loop);}function pause(){if(!running)return;elapsedBeforePause+=performance.now()-startedAt;running=false;cancelAnimationFrame(raf);}function reset(){running=false;cancelAnimationFrame(raf);elapsedBeforePause=0;lastSegment=-1;lastVisual=-1;apply(0);}
+document.getElementById('play').onclick=play;document.getElementById('pause').onclick=pause;document.getElementById('reset').onclick=reset;document.getElementById('full').onclick=()=>document.documentElement.requestFullscreen?.();document.addEventListener('keydown',e=>{if(e.key===' '){running?pause():play();e.preventDefault();}if(e.key==='r')reset();if(e.key==='f')document.documentElement.requestFullscreen?.();if(e.key==='ArrowRight'){elapsedBeforePause=Math.min(TOTAL_MS,elapsedBeforePause+SEGMENT_MS);apply(elapsedBeforePause);}if(e.key==='ArrowLeft'){elapsedBeforePause=Math.max(0,elapsedBeforePause-SEGMENT_MS);apply(elapsedBeforePause);}});apply(0);
+</script>
+</body>
+</html>
