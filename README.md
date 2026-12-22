@@ -1,5 +1,7 @@
 # The Sentence That Lands
 
+Part of the [shared reservoir of Fiche Ceathar and its associated works](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md).
+
 GitHub-ready starter site for the Coherence Engine / Geometry of Understanding seminar.
 
 ## Structure
